@@ -76,5 +76,5 @@ Join our **[Discord server](https://discord.com/invite/K2hmhfHRSt)** to talk wit
 | [<img src="https://tabularis.dev/og/blog/neon-plugin-workspaces.png" alt="Using Neon in Tabularis" width="120" />](https://tabularis.dev/blog/neon-plugin-workspaces) | [Using Neon in Tabularis](https://tabularis.dev/blog/neon-plugin-workspaces) | 2026-11-16 19:00 |
 | [<img src="https://tabularis.dev/og/blog/v0330-open-data-files-ai-completion-read-only-connections.png" alt="v0.33.0: Open Data Files, AI Completion, and Read-Only Connections" width="120" />](https://tabularis.dev/blog/v0330-open-data-files-ai-completion-read-only-connections) | [v0.33.0: Open Data Files, AI Completion, and Read-Only Connections](https://tabularis.dev/blog/v0330-open-data-files-ai-completion-read-only-connections) | 2026-11-16 09:30 |
 
-*Last updated: 2026-12-03 06:29 UTC*
+*Last updated: 2026-12-04 07:34 UTC*
 <!-- BLOG-POSTS:END -->
