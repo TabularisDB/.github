@@ -57,7 +57,9 @@ A desktop client that supports PostgreSQL, MySQL/MariaDB and SQLite, with notebo
 **Available in:** English, Italian, Spanish, Chinese (Simplified), French, German
 
 <div align="center">
-  <img src="https://github.com/TabularisDB/website/blob/main/public/img/overview.gif?raw=true" alt="Tabularis" />
+  <a href="https://tabularis.dev/overview" title="Watch the Tabularis overview video">
+    <img src="https://github.com/TabularisDB/website/blob/main/public/img/overview.gif?raw=true" alt="Tabularis" />
+  </a>
 </div>
 
 ## Community
