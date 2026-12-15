@@ -52,7 +52,7 @@ TabularisDB is the organization behind **[Tabularis](https://github.com/Tabulari
   <a href="https://winstall.app/apps/Debba.Tabularis"><img src="https://img.shields.io/winget/v/Debba.Tabularis?label=WinGet&logo=windows&color=0078D4" alt="WinGet" /></a>
 </p>
 
-A desktop client that supports PostgreSQL, MySQL/MariaDB and SQLite, with notebooks, AI, MCP, and a plugin system built in.
+Tabularis includes two built-in drivers, MySQL/MariaDB and SQLite. The [driver catalog](https://tabularis.dev/plugins/drivers) includes the [official PostgreSQL plugin](https://github.com/TabularisDB/tabularis-postgresql-plugin). Its built-in [MCP server](https://tabularis.dev/wiki/mcp-server) lets AI agents inspect schemas and query saved connections. Writes require approval by default.
 
 **Available in:** English, Italian, Spanish, Chinese (Simplified), French, German
 
