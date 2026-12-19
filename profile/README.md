@@ -78,5 +78,5 @@ Join our **[Discord server](https://discord.com/invite/K2hmhfHRSt)** to talk wit
 | [<img src="https://tabularis.dev/og/blog/v0350-excel-export-find-replace-jetbrains-import.png" alt="v0.35.0: Excel Export, Find & Replace, and JetBrains Import" width="120" />](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | [v0.35.0: Excel Export, Find & Replace, and JetBrains Import](https://tabularis.dev/blog/v0350-excel-export-find-replace-jetbrains-import) | 2026-12-04 09:00 |
 | [<img src="https://tabularis.dev/og/blog/nitrokey-community-program.png" alt="Tabularis Joins the Nitrokey Community Program" width="120" />](https://tabularis.dev/blog/nitrokey-community-program) | [Tabularis Joins the Nitrokey Community Program](https://tabularis.dev/blog/nitrokey-community-program) | 2026-12-01 10:00 |
 
-*Last updated: 2026-12-19 16:38 UTC*
+*Last updated: 2026-12-19 20:57 UTC*
 <!-- BLOG-POSTS:END -->
