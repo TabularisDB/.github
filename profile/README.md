@@ -78,5 +78,5 @@ Join our **[Discord server](https://discord.com/invite/K2hmhfHRSt)** to talk wit
 | [<img src="https://tabularis.dev/og/blog/v0370-excel-import-multi-column-sort-notebook-aliases.png" alt="v0.37.0: Excel Import, Multi-Column Sorting, and Notebook Aliases" width="120" />](https://tabularis.dev/blog/v0370-excel-import-multi-column-sort-notebook-aliases) | [v0.37.0: Excel Import, Multi-Column Sorting, and Notebook Aliases](https://tabularis.dev/blog/v0370-excel-import-multi-column-sort-notebook-aliases) | 2026-12-16 11:43 |
 | [<img src="https://tabularis.dev/og/blog/v0360-postgresql-plugin-grid-edits-server-sessions.png" alt="v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions" width="120" />](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | [v0.36.0: PostgreSQL Moves to a Plugin, Bulk Grid Edits, and Server Sessions](https://tabularis.dev/blog/v0360-postgresql-plugin-grid-edits-server-sessions) | 2026-12-11 09:00 |
 
-*Last updated: 2026-12-31 05:24 UTC*
+*Last updated: 2026-12-31 13:59 UTC*
 <!-- BLOG-POSTS:END -->
